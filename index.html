@@ -182,8 +182,6 @@ footer{background:#2b1608;color:#fff3dc;padding:10px max(16px,6vw) calc(110px + 
 footer .big{font:clamp(40px,8vw,96px)/.95 "Archivo Black",sans-serif;letter-spacing:-.03em;text-wrap:balance}
 footer .meta{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 28px;font-size:15px}
 footer a{color:#e0ad4f;font-weight:800}
-footer .credit{margin-top:6px;padding-top:18px;border-top:1px solid #fff3dc1f;font-size:13px;opacity:.75}
-footer .credit a{color:#fff3dc;font-weight:800;text-decoration:underline;text-underline-offset:3px}
 .cd{display:flex;gap:8px}
 .cd div{border:1px solid #fff3dc44;border-radius:12px;padding:6px 0;width:64px;text-align:center}
 .cd b{display:block;font:22px/1 "Archivo Black",sans-serif}
@@ -218,8 +216,7 @@ footer .credit a{color:#fff3dc;font-weight:800;text-decoration:underline;text-un
   <img src="img/logo.webp" alt="Pote &amp; Pudim" style="width:min(320px,70vw);height:auto">
   <div class="big">ENCOMENDAS ATÉ 24/12</div>
   <div class="cd" aria-label="Tempo restante"><div><b id="cdD">–</b><span>dias</span></div><div><b id="cdH">–</b><span>horas</span></div><div><b id="cdM">–</b><span>min</span></div></div>
-  <div class="meta"><span class="ana">Pedidos pelo WhatsApp: <a href="https://wa.me/5562994719047">(62) 99471-9047</a></span><span>Imagens ilustrativas.</span></div>
-  <div class="credit" hidden>Cardápio digital feito por Renato · <a href="https://wa.me/5562994024674?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20da%20Pote%20%26%20Pudim%20e%20quero%20um%20card%C3%A1pio%20digital%20assim%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">quero um para o meu negócio · (62) 99402-4674</a></div>
+  <div class="meta"><span>Pedidos pelo WhatsApp: <a href="https://wa.me/5562994719047">(62) 99471-9047</a></span><span>Imagens ilustrativas.</span></div>
 </footer>
 
 <style>
@@ -254,15 +251,13 @@ footer .credit a{color:#fff3dc;font-weight:800;text-decoration:underline;text-un
     <label for="dt">Para quando? (até 24/12)</label><input id="dt" placeholder="Ex.: retirar dia 23 à tarde">
     <label for="ob">Observações</label><textarea id="ob" rows="2" placeholder="Entrega, retirada, embalagem…"></textarea>
     <a class="send" id="send" target="_blank" rel="noopener" href="#">Enviar pedido no WhatsApp</a>
-    <p class="fine">O WhatsApp abre com a mensagem pronta. É só conferir e enviar.<span class="ana"><br>(62) 99471-9047</span></p>
+    <p class="fine">O WhatsApp abre com a mensagem pronta. É só conferir e enviar.<span><br>(62) 99471-9047</span></p>
   </div>
 </div>
 
 <script>
 {
-const DEMO=/\.workers\.dev$/.test(location.hostname);
-if(DEMO){document.querySelectorAll('.ana').forEach(e=>e.remove());document.querySelector('.credit').hidden=false}
-const PHONE=DEMO?'5562994024674':'5562994719047', DEADLINE=new Date(2026,11,24,23,59,59);
+const PHONE='5562994719047', DEADLINE=new Date(2026,11,24,23,59,59);
 const I=n=>'a/panetone_i'+String(n).padStart(2,'0')+'.webp';
 // slots: x,y em % da cena, tamanho, rotação, profundidade, frente/desfoque
 const SLOTS=[[14,22,.17,-18,1.4],[86,18,.13,22,1.1],[8,62,.14,10,1.6,'blur'],[92,58,.16,-12,1.3],[24,86,.12,30,.9],[78,88,.15,-25,1.5,'front'],[50,6,.1,12,.7,'blur'],[32,12,.09,-8,.8],[68,10,.11,18,1],[88,38,.1,-30,1.2]];
