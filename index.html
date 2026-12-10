@@ -146,11 +146,11 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{
 </section>
 
 <style>
-.drip{display:block;width:100%;height:70px;margin-top:20px;color:#fff3dc}
-.counter{background:#fff3dc;color:#2b1608;padding:10px max(16px,4vw) 60px}
+.drip{display:block;width:100%;height:70px;margin:20px 0 -2px;color:#fff3dc;position:relative;z-index:1}
+.counter{position:relative;z-index:2;background:#fff3dc;color:#2b1608;padding:24px max(16px,4vw) 60px;text-align:center}
 .counter h2{font:clamp(54px,15vw,180px)/.85 "Archivo Black",sans-serif;letter-spacing:-.04em;margin:0 0 6px}
-.counter p{margin:0 0 22px;max-width:44ch;opacity:.8}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:16px}
+.counter p{margin:0 auto 26px;max-width:44ch;opacity:.8}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),300px));justify-content:center;gap:16px;max-width:1300px;margin:0 auto}
 .card{container-type:inline-size;position:relative;border-radius:24px;overflow:hidden;background:var(--c);color:var(--k);min-height:420px;display:flex;flex-direction:column;justify-content:flex-end;padding:18px;text-align:left;transition:transform .35s}
 .card:hover{transform:translateY(-6px)}
 .card .w{position:absolute;top:12px;left:0;right:0;text-align:center;font:calc(94cqw / (var(--n,8) * .74))/1 "Archivo Black",sans-serif;opacity:.25;letter-spacing:-.03em;white-space:nowrap}
@@ -174,12 +174,12 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{
 .marq div{display:flex;gap:40px;width:max-content;animation:mq 26s linear infinite;font:clamp(40px,8vw,90px)/1 "Archivo Black",sans-serif;letter-spacing:-.02em}
 .marq span:nth-child(even){color:transparent;-webkit-text-stroke:1.5px #fff3dc}
 @keyframes mq{to{transform:translateX(-50%)}}
-.quote{background:#2b1608;color:#fff3dc;padding:60px max(16px,6vw);display:grid;gap:22px}
-.quote blockquote{margin:0;font:italic clamp(34px,6vw,64px)/1.05 "Instrument Serif",serif;max-width:18ch}
+.quote{background:#2b1608;color:#fff3dc;padding:60px max(16px,6vw);display:grid;gap:22px;justify-items:center;text-align:center}
+.quote blockquote{margin:0;font:italic clamp(34px,6vw,64px)/1.05 "Instrument Serif",serif;max-width:18ch;text-wrap:balance}
 .quote p{max-width:46ch;opacity:.75;margin:0}
-footer{background:#2b1608;color:#fff3dc;padding:20px max(16px,6vw) calc(110px + env(safe-area-inset-bottom));display:grid;gap:20px;border-top:1px solid #fff3dc22}
-footer .big{font:clamp(44px,10vw,110px)/.9 "Archivo Black",sans-serif;letter-spacing:-.03em}
-footer .meta{display:flex;flex-wrap:wrap;gap:12px 28px;font-size:15px}
+footer{background:#2b1608;color:#fff3dc;padding:40px max(16px,6vw) calc(110px + env(safe-area-inset-bottom));display:grid;gap:22px;justify-items:center;text-align:center;border-top:1px solid #fff3dc22}
+footer .big{font:clamp(40px,8vw,96px)/.95 "Archivo Black",sans-serif;letter-spacing:-.03em;text-wrap:balance}
+footer .meta{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 28px;font-size:15px}
 footer a{color:#e0ad4f;font-weight:800}
 .cd{display:flex;gap:8px}
 .cd div{border:1px solid #fff3dc44;border-radius:12px;padding:6px 0;width:64px;text-align:center}
