@@ -178,7 +178,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{
 .quote{background:#2b1608;color:#fff3dc;padding:60px max(16px,6vw);display:grid;gap:22px;justify-items:center;text-align:center}
 .quote blockquote{margin:0;font:italic clamp(34px,6vw,64px)/1.05 "Instrument Serif",serif;max-width:18ch;text-wrap:balance}
 .quote p{max-width:46ch;opacity:.75;margin:0}
-footer{background:#2b1608;color:#fff3dc;padding:40px max(16px,6vw) calc(110px + env(safe-area-inset-bottom));display:grid;gap:22px;justify-items:center;text-align:center;border-top:1px solid #fff3dc22}
+footer{background:#2b1608;color:#fff3dc;padding:10px max(16px,6vw) calc(110px + env(safe-area-inset-bottom));display:grid;gap:22px;justify-items:center;text-align:center}
 footer .big{font:clamp(40px,8vw,96px)/.95 "Archivo Black",sans-serif;letter-spacing:-.03em;text-wrap:balance}
 footer .meta{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 28px;font-size:15px}
 footer a{color:#e0ad4f;font-weight:800}
@@ -204,6 +204,16 @@ footer a{color:#e0ad4f;font-weight:800}
   <blockquote>Feito à mão, doce em cada detalhe.</blockquote>
   <p>Escolha, monte seu pedido e envie direto no WhatsApp.</p>
 </section>
+<style>
+.trail{background:#2b1608;padding:26px 0 30px}
+.trail .m{overflow:hidden;-webkit-mask:linear-gradient(90deg,#0000,#000 12%,#000 88%,#0000);mask:linear-gradient(90deg,#0000,#000 12%,#000 88%,#0000)}
+.trail .tk{display:flex;align-items:center;gap:clamp(28px,5vw,70px);width:max-content;animation:tr 60s linear infinite}
+.trail img{height:clamp(44px,6vw,72px);width:auto;filter:drop-shadow(0 8px 10px #0008);animation:fl 5s ease-in-out infinite alternate;animation-delay:calc(var(--i) * -.7s)}
+.trail img:nth-child(odd){height:clamp(34px,4.5vw,56px)}
+@keyframes tr{to{transform:translateX(-50%)}}
+@keyframes fl{from{transform:translateY(-10px) rotate(-12deg)}to{transform:translateY(10px) rotate(12deg)}}
+</style>
+<div class="trail" aria-hidden="true"><div class="m"><div class="tk"><img src="a/panetone_i03.webp" alt="" loading="lazy" style="--i:0"><img src="a/chocotone_i01.webp" alt="" loading="lazy" style="--i:1"><img src="a/biscoitos_i02.webp" alt="" loading="lazy" style="--i:2"><img src="a/trufado_s01.webp" alt="" loading="lazy" style="--i:3"><img src="a/panetone_i06.webp" alt="" loading="lazy" style="--i:4"><img src="a/chocotone_i09.webp" alt="" loading="lazy" style="--i:5"><img src="a/panetone_i01.webp" alt="" loading="lazy" style="--i:6"><img src="a/trufado_s06.webp" alt="" loading="lazy" style="--i:7"><img src="a/biscoitos_i01.webp" alt="" loading="lazy" style="--i:8"><img src="a/panetone_i09.webp" alt="" loading="lazy" style="--i:9"><img src="a/chocotone_i04.webp" alt="" loading="lazy" style="--i:10"><img src="a/biscoitos_i06.webp" alt="" loading="lazy" style="--i:11"><img src="a/trufado_s05.webp" alt="" loading="lazy" style="--i:12"><img src="a/panetone_i04.webp" alt="" loading="lazy" style="--i:13"><img src="a/panetone_i03.webp" alt="" loading="lazy" style="--i:0"><img src="a/chocotone_i01.webp" alt="" loading="lazy" style="--i:1"><img src="a/biscoitos_i02.webp" alt="" loading="lazy" style="--i:2"><img src="a/trufado_s01.webp" alt="" loading="lazy" style="--i:3"><img src="a/panetone_i06.webp" alt="" loading="lazy" style="--i:4"><img src="a/chocotone_i09.webp" alt="" loading="lazy" style="--i:5"><img src="a/panetone_i01.webp" alt="" loading="lazy" style="--i:6"><img src="a/trufado_s06.webp" alt="" loading="lazy" style="--i:7"><img src="a/biscoitos_i01.webp" alt="" loading="lazy" style="--i:8"><img src="a/panetone_i09.webp" alt="" loading="lazy" style="--i:9"><img src="a/chocotone_i04.webp" alt="" loading="lazy" style="--i:10"><img src="a/biscoitos_i06.webp" alt="" loading="lazy" style="--i:11"><img src="a/trufado_s05.webp" alt="" loading="lazy" style="--i:12"><img src="a/panetone_i04.webp" alt="" loading="lazy" style="--i:13"></div></div></div>
 <footer>
   <img src="img/logo.webp" alt="Pote &amp; Pudim" style="width:min(320px,70vw);height:auto">
   <div class="big">ENCOMENDAS ATÉ 24/12</div>
